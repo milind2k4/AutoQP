@@ -1,6 +1,6 @@
 # AutoQP
 
-Centralized, AI-assisted exam question bank and LaTeX compilation platform.
+Centralized, AI-assisted exam question bank & LaTeX compilation platform.
 Replaces manual, word-processor-based exam typesetting with a shared,
 subject-scoped question bank, a human-reviewed AI intake pipeline, an
 automated blueprint-based paper assembler, and a LaTeX/Tectonic compilation
